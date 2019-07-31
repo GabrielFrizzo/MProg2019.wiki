@@ -11,4 +11,4 @@ Aqui são inseridos snippets de códigos úteis ou utilizados em discussões dur
 * sys(TODO)
 * statistics(TODO)
 ## Misc
-* [Ler inputs](https://github.com/GabrielFrizzo/MProg2019/blob/master/snippets/reading_input.py)
+* [Ler inputs](https://github.com/GabrielFrizzo/MProg2019/wiki/Ler-inputs)
