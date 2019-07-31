@@ -6,7 +6,7 @@ Aqui são inseridos snippets de códigos úteis ou utilizados em discussões dur
 * math(TODO)
 * itertools(TODO)
 * bisect(TODO)
-* [re](https://github.com/GabrielFrizzo/MProg2019/blob/master/snippets/regex.py)
+* [re](https://github.com/GabrielFrizzo/MProg2019/wiki/re)
 * random(TODO)
 * sys(TODO)
 * statistics(TODO)
