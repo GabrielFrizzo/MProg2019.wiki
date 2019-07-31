@@ -5,4 +5,4 @@ Aqui são inseridos snippets de códigos úteis ou utilizados em discussões dur
 ## Bibliotecas
 
 ## Misc
-
+[Ler inputs](https://github.com/GabrielFrizzo/MProg2019/blob/master/snippets/reading_input.py)
